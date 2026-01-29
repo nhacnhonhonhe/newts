@@ -45,7 +45,7 @@ int main() {
         cout << "Lan do thu " << i + 1 << ": ";
         cin >> dist;
         // TODO: Thêm giá trị dist vào cuối vector distanceHistory
-
+effegfdgdgd
     }
 
     // --- PHẦN 4: PHÂN TÍCH VÀ CẢNH BÁO ---
